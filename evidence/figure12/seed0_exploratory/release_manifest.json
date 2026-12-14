@@ -1,9 +1,9 @@
 {
-  "revision_date": "2026-11-27",
+  "revision_date": "2026-12-14",
   "files": {
     "README.md": {
-      "sha256": "97a02ad03920f569a715d67bbda25dc732235c234220596c8864f4d6e5a3d84b",
-      "bytes": 4954
+      "sha256": "4e27a4614647eef1a1af573d89022050602fbd3fe2d621351f5497b364ff066c",
+      "bytes": 4598
     },
     "adapter_model.py": {
       "sha256": "e887ce7871ffc73afa25efb16846456cae964d48ea7bbbc57e50fdacfb43a718",

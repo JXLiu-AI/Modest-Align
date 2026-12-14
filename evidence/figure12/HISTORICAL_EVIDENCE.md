@@ -27,14 +27,11 @@ number from a different task is not treated as evidence for that figure.
 
 ## Authors' Clarification Of The Historical Procedure
 
-The authors subsequently clarified that the original subsets targeted
-approximately 50 images per dataset, depending on suitable images in each
-class, and that Modest-Align used a multi-seed top-1 mean whereas CLIP used
-a single classification-script evaluation. See
-[the attributed clarification](HISTORICAL_AUTHOR_CLARIFICATION.md).
-This is an author-supplied procedural account, not an independently recovered
-per-run ledger. The exact historical seed count and per-seed image lists are
-not established by the retained artifacts, and no per-seed resampling is asserted.
+The original aggregation procedure is described based on the
+[authors' account](HISTORICAL_AUTHOR_CLARIFICATION.md). They report that
+the subsets targeted approximately 50 images per dataset, depending on class
+availability. Modest-Align's top-1 scores were averaged across seeds, while
+CLIP was evaluated once with a separate classification script.
 
 ## New Documented Evaluation
 
